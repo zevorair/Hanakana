@@ -1,8 +1,4 @@
-import kanaA from '../data/kana/03042.json';
-import kanaE from '../data/kana/03048.json';
-import kanaI from '../data/kana/03044.json';
-import kanaO from '../data/kana/0304a.json';
-import kanaU from '../data/kana/03046.json';
+import kanaData from '../data/kana.json';
 
 import type { Point } from './geometry.ts';
 
@@ -35,7 +31,7 @@ export type ReferenceKana = {
   strokes: ReferenceStroke[];
 };
 
-const RAW_FILES = [kanaA, kanaI, kanaU, kanaE, kanaO] as unknown as RawKanaFile[];
+const RAW_FILES = kanaData as unknown as RawKanaFile[];
 
 export const KANA_REFERENCES: ReferenceKana[] = RAW_FILES.map((file) => ({
   character: file.character,

@@ -1,11 +1,12 @@
 import { gradeCharacter, KANA_REFERENCES, normalizeCharacter } from '@hanakana/draw';
 import { useMemo, useState } from 'react';
-import { PanResponder, Pressable, StyleSheet, View, type LayoutChangeEvent } from 'react-native';
+import { PanResponder, Pressable, ScrollView, StyleSheet, View, type LayoutChangeEvent } from 'react-native';
 import Svg, { Path } from 'react-native-svg';
 
 import { ThemedText } from '@/components/themed-text';
 import { ThemedView } from '@/components/themed-view';
 import { MaxContentWidth, Radius, Spacing } from '@/constants/theme';
+import { KANA_ROMAJI } from '@/data/kana-romaji';
 import { useTheme } from '@/hooks/use-theme';
 import { logFacetReview } from '@/lib/db';
 
@@ -14,7 +15,6 @@ type Ink = { strokes: Point[][]; current: Point[] };
 type Feedback = { text: string; tone: 'good' | 'warn' | 'bad' };
 
 const emptyInk: Ink = { strokes: [], current: [] };
-const ROMAJI: Record<string, string> = { あ: 'a', い: 'i', う: 'u', え: 'e', お: 'o' };
 
 function pixelPath(points: Point[]): string {
   if (points.length === 0) return '';
@@ -34,7 +34,7 @@ export default function KanaScreen() {
   const [canvas, setCanvas] = useState({ width: 0, height: 0 });
 
   const reference = KANA_REFERENCES[drillIndex];
-  const romaji = ROMAJI[reference.character] ?? '';
+  const romaji = KANA_ROMAJI[reference.character] ?? '';
 
   const responder = useMemo(
     () =>
@@ -96,7 +96,10 @@ export default function KanaScreen() {
   return (
     <ThemedView style={styles.container}>
       <View style={styles.content}>
-        <View style={styles.chips}>
+        <ScrollView
+          horizontal
+          showsHorizontalScrollIndicator={false}
+          contentContainerStyle={styles.chips}>
           {KANA_REFERENCES.map((item, i) => (
             <Pressable
               key={item.character}
@@ -114,7 +117,7 @@ export default function KanaScreen() {
               </ThemedText>
             </Pressable>
           ))}
-        </View>
+        </ScrollView>
 
         <ThemedText themeColor="textSecondary" style={styles.hint}>
           Draw 「{reference.character}」 ({romaji}) – {reference.strokeCount} strokes
@@ -209,7 +212,7 @@ const styles = StyleSheet.create({
     width: '100%',
     alignSelf: 'center',
   },
-  chips: { flexDirection: 'row', gap: Spacing.two, justifyContent: 'center' },
+  chips: { flexDirection: 'row', gap: Spacing.two, paddingHorizontal: Spacing.two },
   chip: {
     width: 48,
     height: 48,
