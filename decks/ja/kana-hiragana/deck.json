@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-kana-hiragana",
+  "version": "0.1.0",
+  "name": { "en": "Hiragana basics", "id": "Dasar Hiragana", "ja": "ひらがなの基本" },
+  "description": {
+    "en": "The five vowels with stroke data.",
+    "id": "Lima vokal dengan urutan coretan."
+  },
+  "targetLang": "ja",
+  "glossLangs": ["en", "id"],
+  "level": { "system": "custom", "value": "beginner" },
+  "cardCount": 5,
+  "license": "CC-BY-SA-4.0",
+  "authors": ["hanakana"],
+  "sources": ["kanjivg"],
+  "created": "2026-12-08",
+  "updated": "2026-12-08"
+}

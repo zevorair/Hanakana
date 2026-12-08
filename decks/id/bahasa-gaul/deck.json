@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "id-bahasa-gaul",
+  "version": "0.1.0",
+  "name": { "en": "Indonesian slang", "id": "Bahasa gaul", "ja": "インドネシアの若者言葉" },
+  "description": {
+    "en": "Everyday Indonesian slang for chat and social media.",
+    "id": "Bahasa gaul sehari-hari untuk chat dan media sosial."
+  },
+  "targetLang": "id",
+  "glossLangs": ["en", "ja"],
+  "level": { "system": "custom", "value": "beginner" },
+  "cardCount": 3,
+  "license": "CC-BY-SA-4.0",
+  "authors": ["hanakana"],
+  "sources": ["kamus-alay"],
+  "created": "2026-12-08",
+  "updated": "2026-12-08"
+}

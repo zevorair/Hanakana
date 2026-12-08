@@ -1,0 +1,14 @@
+{
+  "name": "hanakana",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "app": "npm run start -w @hanakana/mobile",
+    "validate": "npm run validate -w @hanakana/schema",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  }
+}

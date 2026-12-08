@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "en-core-100",
+  "version": "0.1.0",
+  "name": { "en": "English core words", "id": "Kata inti bahasa Inggris" },
+  "description": { "en": "Sample of the 100 most useful English words." },
+  "targetLang": "en",
+  "glossLangs": ["id", "ja"],
+  "level": { "system": "custom", "value": "beginner" },
+  "cardCount": 3,
+  "license": "CC-BY-SA-4.0",
+  "authors": ["hanakana"],
+  "sources": ["authored"],
+  "created": "2026-12-08",
+  "updated": "2026-12-08"
+}

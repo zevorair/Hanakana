@@ -1,0 +1,3 @@
+{"id":"en-vocab-hello","type":"vocab","lang":"en","front":"hello","gloss":{"id":"halo","ja":"こんにちは"},"pos":"interjection","register":"neutral","example":{"sentence":"Hello, how are you?","translations":{"id":"Halo, apa kabar?","ja":"こんにちは、元気ですか？"},"source":"authored"}}
+{"id":"en-vocab-water","type":"vocab","lang":"en","front":"water","gloss":{"id":"air","ja":"水"},"pos":"noun","register":"neutral","example":{"sentence":"Could I get some water, please?","translations":{"id":"Boleh minta air?"},"source":"authored"}}
+{"id":"en-vocab-eat","type":"vocab","lang":"en","front":"eat","gloss":{"id":"makan","ja":"食べる"},"pos":"verb","register":"neutral","example":{"sentence":"Let's eat.","translations":{"id":"Ayo makan."},"source":"authored"}}
